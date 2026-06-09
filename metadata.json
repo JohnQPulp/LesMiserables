@@ -1,0 +1,16 @@
+{
+  "title": "Les Misérables",
+  "shortTitle": "Les Misérables",
+  "author": "Victor Hugo",
+  "translator": "Isabel F. Hapgood",
+  "year": 1862,
+  "source": "https://standardebooks.org/ebooks/victor-hugo/les-miserables/isabel-f-hapgood",
+  "words": 559207,
+  "pulpDate": null,
+  "repo": "https://github.com/JohnQPulp/LesMiserables",
+  "wikipedia": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables",
+  "blurb": "foo",
+  "blurb2": "bar",
+  "useAvif": true,
+  "authorWidth": null
+}
